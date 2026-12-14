@@ -36,8 +36,8 @@ a{color:var(--pri)}
  background:radial-gradient(closest-side,var(--c) 0,var(--c) 30%,transparent 100%);animation:drift 22s ease-in-out infinite alternate}
 .blob.a{--c:#0891b2;top:-240px;left:-240px}.blob.b{--c:#6d28d9;top:calc(30% - 120px);right:-280px;animation-duration:28s}
 @keyframes drift{to{transform:translate(120px,80px) scale(1.15)}}
-.top{position:sticky;top:0;z-index:20;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-.top.scrolled{background:rgba(3,10,18,.94);border-color:var(--line)}
+.top{position:sticky;top:0;z-index:50;background:rgba(3,10,18,.94);backdrop-filter:blur(12px);transition:background .3s,border-color .3s;border-bottom:1px solid var(--line)}
+.top.scrolled{background:rgba(3,10,18,.96);border-color:var(--line)}
 .top .in{max-width:1180px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;gap:24px}
 .brand{font:700 20px/1 var(--head);letter-spacing:.24em;color:var(--text);text-decoration:none;display:flex;align-items:center;gap:10px}
 .brand i{width:12px;height:12px;border-radius:50%;background:var(--pri);box-shadow:0 0 14px var(--pri);animation:beat 2.4s ease-in-out infinite}
@@ -130,12 +130,6 @@ p.intro{text-align:center;color:var(--dim);max-width:680px;margin:0 auto 46px;fo
 .dl-badge.ready{color:#02131c;background:linear-gradient(135deg,var(--pri),var(--pri2))}
 .dl-badge.soon{color:var(--dim);border:1px solid var(--line2);background:rgba(255,255,255,.04)}
 .dl-card h3{font:700 22px/1.2 var(--head);margin:0 0 8px}
-<<<<<<< HEAD
-.dl-card p{margin:0 0 22px;color:var(--dim);font-size:15px}
-.dl-card .btn{margin-top:auto;justify-content:center;width:100%}
-.dl-card .btn.soon-btn{opacity:.65;cursor:default;pointer-events:none}
-.dl-card .btn.soon-btn:hover{transform:none;border-color:var(--line2)}
-=======
 .dl-card p{margin:0 0 18px;color:var(--dim);font-size:15px}
 .dl-card code{color:var(--pri);font-size:13.5px}
 .dl-actions{margin-top:auto;display:flex;flex-direction:column;gap:10px}
@@ -149,7 +143,6 @@ p.intro{text-align:center;color:var(--dim);max-width:680px;margin:0 auto 46px;fo
 .win-opt-btn:hover{border-color:var(--pri);background:rgba(34,211,238,.16);transform:translateY(-2px)}
 .win-opt-btn strong{font:700 14.5px/1.2 var(--head);color:var(--pri)}
 .win-opt-btn span{font-size:12.5px;color:var(--dim);word-break:break-all}
->>>>>>> 5173f53 (Initial Jarvis Mark LVIII website upload)
 .dl-note{text-align:center;color:var(--dim);font-size:14px;margin-top:20px}
 .dl-note code{color:var(--pri)}
 
@@ -233,11 +226,7 @@ body .tvc-tease button:hover{color:var(--text);background:rgba(255,255,255,.08)}
 <body>
 <div class="sky"><div class="blob a"></div><div class="blob b"></div></div>
 <header class="top"><div class="in"><a class="brand" href="./"><i></i>J.A.R.V.I.S</a><nav><a class="hide" href="#features">Features</a><a class="hide" href="#how">How it works</a><a class="hide" href="#star-github">Star on GitHub</a><a class="hide" href="#suggest-feature">Suggest a Feature</a><a class="btn main sm" href="#download">Download</a></nav></div></header>
-<<<<<<< HEAD
-<div class="wrap"><div class="hero"><div><span class="kicker"><b></b>MARK LVIII (58) · By YASHCODER2014</span><h1 class="big">Talk to your PC.<br><span class="grad">It does the work.</span></h1><p class="lead">Jarvis is a cross-platform real-time voice AI assistant for Windows, macOS, and Linux built on the Gemini Live API — hearing, seeing, speaking, and controlling your computer with zero subscriptions and full autonomy.</p><div class="ctas"><a class="btn main" href="#download">Download →</a><a class="btn ghost" href="#star-github">Give a Star ★</a><a class="btn ghost" href="#suggest-feature">Suggest a Feature</a></div><p class="req">Windows (x86 &amp; x64) &amp; Open Source available now · Linux &amp; macOS coming soon</p></div><div class="core" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="dot"></div><div class="glow"></div><div class="said">Hey Jarvis, <em>snap Chrome to the left</em></div><div class="wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div></div>
-=======
 <div class="wrap"><div class="hero"><div><span class="kicker"><b></b>MARK LVIII (58) · By YASHCODER2014</span><h1 class="big">Talk to your PC.<br><span class="grad">It does the work.</span></h1><p class="lead">Jarvis is a cross-platform real-time voice AI assistant for Windows, macOS, and Linux built on the Gemini Live API — hearing, seeing, speaking, and controlling your computer with zero subscriptions and full autonomy.</p><div class="ctas"><a class="btn main" href="#download">Download →</a><a class="btn ghost" href="#star-github">Give a Star ★</a><a class="btn ghost" href="#suggest-feature">Suggest a Feature</a></div><p class="req">Windows 10 &amp; 11 Installer &amp; Portable ZIP · Linux (x86 &amp; x64) · Open Source (Windows, macOS, Linux ARM64 &amp; macOS) · Android &amp; iOS coming soon</p></div><div class="core" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="dot"></div><div class="glow"></div><div class="said">Hey Jarvis, <em>snap Chrome to the left</em></div><div class="wave"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div></div></div>
->>>>>>> 5173f53 (Initial Jarvis Mark LVIII website upload)
 
 <div class="marquee"><div class="row"><span>minimise Spotify</span><span>put Chrome on the second monitor</span><span>snap this to the left</span><span>close everything except the browser</span><span>open the calculator</span><span>set a picture of mountains as my wallpaper</span><span>what's the weather in Indore?</span><span>turn Spotify down</span><span>research budget 3D printers for 10 minutes</span><span>undo my last action</span><span>minimise Spotify</span><span>put Chrome on the second monitor</span><span>snap this to the left</span><span>close everything except the browser</span><span>open the calculator</span><span>set a picture of mountains as my wallpaper</span><span>what's the weather in Indore?</span><span>turn Spotify down</span><span>research budget 3D printers for 10 minutes</span><span>undo my last action</span></div></div>
 
@@ -331,20 +320,12 @@ body .tvc-tease button:hover{color:var(--text);background:rgba(255,255,255,.08)}
     <div class="reveal">
       <p class="eyebrow" style="text-align:left">Why Jarvis Mark LVIII</p>
       <h2>Built to be the assistant you always wanted.</h2>
-<<<<<<< HEAD
-      <p>Most AI assistants live in a browser tab and only talk. Jarvis runs on Windows, macOS, and Linux — hearing you, reading your screen, managing windows and files, running background tasks, and keeping you connected from your phone.</p>
-=======
       <p>Most AI assistants live in a browser tab and only talk. Jarvis runs on Windows, macOS, Linux, and mobile — hearing you, reading your screen, managing windows and files, running background tasks, and keeping you connected from your phone.</p>
->>>>>>> 5173f53 (Initial Jarvis Mark LVIII website upload)
       <p>Switch between Gemini Live and local/hosted models, create and toggle your own Python plugins, and keep your data, memory, and configuration under your control.</p>
     </div>
     <div class="facts">
       <div class="fact reveal"><strong class="grad">99–100%</strong><span>right-tool accuracy across 110 real requests in 7 languages</span></div>
-<<<<<<< HEAD
-      <div class="fact reveal"><strong class="grad">3 OS</strong><span>Windows 10/11, macOS, and Linux support with platform honesty</span></div>
-=======
       <div class="fact reveal"><strong class="grad">Cross-OS</strong><span>Windows 10 &amp; 11, Linux (x86/x64/ARM64) &amp; macOS via Open Source · Mobile soon</span></div>
->>>>>>> 5173f53 (Initial Jarvis Mark LVIII website upload)
       <div class="fact reveal"><strong class="grad">~50</strong><span>languages supported via neural Piper voices on CPU</span></div>
     </div>
   </div>
@@ -354,13 +335,8 @@ body .tvc-tease button:hover{color:var(--text);background:rgba(255,255,255,.08)}
   <p class="eyebrow">How it works</p>
   <h2 class="title reveal">Up and running in minutes.</h2>
   <ol class="steps">
-<<<<<<< HEAD
-    <li class="reveal">Download the Windows installer from the Downloads section below to your PC.</li>
-    <li class="reveal">Run the installer to install the app. On first launch, enter your Gemini API key (which you can claim and use for free from Google AI Studio).</li>
-=======
     <li class="reveal">Download the Windows 10 &amp; 11 installer (With Launcher / Without Launcher), the Windows Portable ZIP, or the Linux (x86 &amp; x64) package — or clone our Open Source repository on Windows, macOS, or Linux ARM64.</li>
     <li class="reveal">Launch the EXE/AppImage (or extract the Portable ZIP and run <code>Jarvis-Mark-LVIII.exe</code>, or run <code>python setup.py</code> followed by <code>python main.py</code> in VS Code), then enter your Gemini API key (free from Google AI Studio).</li>
->>>>>>> 5173f53 (Initial Jarvis Mark LVIII website upload)
     <li class="reveal">Launch Jarvis, launch to speak “Hey Jarvis wake up” or “Wake up Jarvis home”, and not using mic to select UI two buttons “Hey Jarvis wake up” or “Wake up Jarvis home” button to launch Jarvis.</li>
   </ol>
   <div class="video-box reveal">
@@ -371,36 +347,6 @@ body .tvc-tease button:hover{color:var(--text);background:rgba(255,255,255,.08)}
 <section class="s wrap" id="download">
   <p class="eyebrow">Downloads</p>
   <h2 class="title reveal">Get Jarvis Mark LVIII</h2>
-<<<<<<< HEAD
-  <p class="intro reveal">Windows (x86 &amp; x64) downloads directly from your <code>download</code> folder, or inspect the full source code on GitHub. Linux and macOS are coming soon.</p>
-  <div class="dl-grid">
-    <div class="dl-card active reveal">
-      <span class="dl-badge ready">Available Now</span>
-      <h3>Windows (x86 &amp; x64)</h3>
-      <p>You can download the Windows EXEs file here.</p>
-      <a class="btn main" id="windowsDownloadBtn" href="./download/JARVIS_SETUP_LVIII.exe" download="JARVIS_SETUP_LVIII.exe">Download Windows →</a>
-    </div>
-    <div class="dl-card active reveal">
-      <span class="dl-badge ready">Available Now</span>
-      <h3>Open Source by YashCoder2014</h3>
-      <p>Jarvis Mark LVIII full source code available on GitHub — latest updates available.</p>
-      <a class="btn main" href="https://github.com/YashCoder2014/Jarvis-Mark-LVIII" target="_blank" rel="noopener noreferrer">Click to Open →</a>
-    </div>
-    <div class="dl-card reveal">
-      <span class="dl-badge soon">Coming Soon</span>
-      <h3>Linux</h3>
-      <p>Linux build is coming soon.</p>
-      <button class="btn ghost soon-btn" type="button" disabled aria-disabled="true" tabindex="-1">Coming Soon</button>
-    </div>
-    <div class="dl-card reveal">
-      <span class="dl-badge soon">Coming Soon</span>
-      <h3>macOS</h3>
-      <p>macOS build is coming soon.</p>
-      <button class="btn ghost soon-btn" type="button" disabled aria-disabled="true" tabindex="-1">Coming Soon</button>
-    </div>
-  </div>
-  <p class="dl-note" id="downloadStatus">Click the Windows button above to download <code>JARVIS_SETUP_LVIII.exe</code> directly from the <code>download</code> folder.</p>
-=======
   <p class="intro reveal">Download the direct EXE installer or Portable ZIP for <strong>Windows 10 &amp; 11</strong>, the <strong>Linux (x86 &amp; x64)</strong> build, or run our full Open Source repository on <strong>Windows, macOS, and Linux ARM64</strong>. Android and iOS builds are coming soon.</p>
   <div class="dl-grid">
     <!-- 1. Windows 10 & 11 -->
@@ -492,7 +438,6 @@ body .tvc-tease button:hover{color:var(--text);background:rgba(255,255,255,.08)}
     </div>
   </div>
   <p class="dl-note" id="downloadStatus">Choose Windows 10 &amp; 11, <code>Portable-Jarvis-Mark-LVIII.zip</code>, Linux (x86 &amp; x64), or run via our Open Source GitHub repository on Linux ARM64 &amp; macOS.</p>
->>>>>>> 5173f53 (Initial Jarvis Mark LVIII website upload)
 </section>
 
 <section class="s wrap" id="star-github">
@@ -555,12 +500,6 @@ el.style.setProperty('--mx',(ev.clientX-r.left)+'px');el.style.setProperty('--my
 
 (function(){
   var dlBtn=document.getElementById('windowsDownloadBtn');
-<<<<<<< HEAD
-  var dlStatus=document.getElementById('downloadStatus');
-  if(dlBtn){
-    dlBtn.addEventListener('click',function(){
-      var attrName=dlBtn.getAttribute('download')||'JARVIS_SETUP_LVIII.exe';
-=======
   var winOpts=document.getElementById('windowsOptions');
   var portBtn=document.getElementById('portableDownloadBtn');
   var linuxBtn=document.getElementById('linuxDownloadBtn');
@@ -594,7 +533,6 @@ el.style.setProperty('--mx',(ev.clientX-r.left)+'px');el.style.setProperty('--my
   if(linuxBtn){
     linuxBtn.addEventListener('click',function(){
       var attrName=linuxBtn.getAttribute('download')||'Jarvis_Mark_LVIII-x86_64.AppImage';
->>>>>>> 5173f53 (Initial Jarvis Mark LVIII website upload)
       if(dlStatus){
         dlStatus.textContent='Downloading ' + attrName + ' ...';
       }
