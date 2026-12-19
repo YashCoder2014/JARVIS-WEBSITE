@@ -339,8 +339,14 @@ body .tvc-tease button:hover{color:var(--text);background:rgba(255,255,255,.08)}
     <li class="reveal">Launch the EXE/AppImage (or extract the Portable ZIP and run <code>Jarvis-Mark-LVIII.exe</code>, or run <code>python setup.py</code> followed by <code>python main.py</code> in VS Code), then enter your Gemini API key (free from Google AI Studio).</li>
     <li class="reveal">Launch Jarvis, launch to speak “Hey Jarvis wake up” or “Wake up Jarvis home”, and not using mic to select UI two buttons “Hey Jarvis wake up” or “Wake up Jarvis home” button to launch Jarvis.</li>
   </ol>
-  <div class="video-box reveal">
-    <a href="https://www.youtube.com/watch?v=dCQqW8x5eUA" target="_blank" rel="noopener noreferrer" class="btn main sm">[Watch the full setup video on YouTube]</a>
+  <div class="video-box reveal" id="videos">
+    <h3 style="font:700 22px/1.2 var(--head);margin:0 0 8px">Setup Guide Video</h3>
+    <p>PC walkthrough for <code>JarvisMarkLVIII-UpdateMain.zip</code>: extract the ZIP, open in VS Code with Python installed, run <code>setup.py</code> first, then run <code>main.py</code>.</p>
+    <video controls preload="metadata" poster="./assets/setup-poster.jpg" style="width:100%;max-width:860px;border-radius:14px;background:#000;border:1px solid var(--line2);margin:0 auto 18px;display:block">
+      <source src="./videos/jarvis-setup-guide.mp4" type="video/mp4">
+      Your browser does not support the video player.
+    </video>
+    <a href="https://www.youtube.com/watch?v=dCQqW8x5eUA" target="_blank" rel="noopener noreferrer" class="btn main sm">Watch the full setup video on YouTube</a>
   </div>
 </section>
 
@@ -386,6 +392,17 @@ body .tvc-tease button:hover{color:var(--text);background:rgba(255,255,255,.08)}
       <p>Supported exclusively on <strong>Linux x86 and x64</strong> architectures. Download the Linux package or run directly from source, enter your Gemini API key, and start Jarvis.</p>
       <div class="dl-actions">
         <a class="btn main" id="linuxDownloadBtn" href="./download/Jarvis_Mark_LVIII-x86_64.AppImage" download="Jarvis_Mark_LVIII-x86_64.AppImage">Download Linux (x86 &amp; x64) →</a>
+      </div>
+    </div>
+
+    <!-- 3b. Cross-Platform Python ZIP (Windows / macOS / Linux) -->
+    <div class="dl-card active reveal">
+      <span class="dl-badge ready">All Platforms · Python ZIP</span>
+      <h3>Windows · macOS · Linux (ZIP)</h3>
+      <p>Cross-platform release package (<code>JarvisMarkLVIII-UpdateMain.zip</code>). Extract the ZIP, open it in <strong>VS Code</strong> with Python installed, run <code>setup.py</code> first, then run <code>main.py</code>.</p>
+      <div class="dl-actions">
+        <a class="btn main" id="universalZipDownloadBtn" href="https://github.com/YashCoder2014/JARVIS.com/releases/latest/download/JarvisMarkLVIII-UpdateMain.zip" download="JarvisMarkLVIII-UpdateMain.zip">Download JarvisMarkLVIII-UpdateMain.zip →</a>
+        <a class="btn ghost sm" href="#videos">Watch Setup Guide Video →</a>
       </div>
     </div>
 
@@ -503,6 +520,7 @@ el.style.setProperty('--mx',(ev.clientX-r.left)+'px');el.style.setProperty('--my
   var winOpts=document.getElementById('windowsOptions');
   var portBtn=document.getElementById('portableDownloadBtn');
   var linuxBtn=document.getElementById('linuxDownloadBtn');
+  var universalZipBtn=document.getElementById('universalZipDownloadBtn');
   var dlStatus=document.getElementById('downloadStatus');
   if(dlBtn&&winOpts){
     dlBtn.addEventListener('click',function(){
@@ -533,6 +551,14 @@ el.style.setProperty('--mx',(ev.clientX-r.left)+'px');el.style.setProperty('--my
   if(linuxBtn){
     linuxBtn.addEventListener('click',function(){
       var attrName=linuxBtn.getAttribute('download')||'Jarvis_Mark_LVIII-x86_64.AppImage';
+      if(dlStatus){
+        dlStatus.textContent='Downloading ' + attrName + ' ...';
+      }
+    });
+  }
+  if(universalZipBtn){
+    universalZipBtn.addEventListener('click',function(){
+      var attrName=universalZipBtn.getAttribute('download')||'JarvisMarkLVIII-UpdateMain.zip';
       if(dlStatus){
         dlStatus.textContent='Downloading ' + attrName + ' ...';
       }
